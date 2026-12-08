@@ -3,63 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff6e8">
-  <title>星汉斩妖录 · 官方网站</title>
-  <meta name="description" content="执剑入星汉，与群英共赴征途。欢迎来到《星汉斩妖录》，前往 TapTap 了解游戏。">
-  <meta property="og:title" content="星汉斩妖录 · 官方网站">
-  <meta property="og:image" content="https://pppperry.github.io/xinghan-demon-hunt/hero-wide.png">
-  <link rel="icon" href="poster-square.png" type="image/png">
+  <meta name="theme-color" content="#0a1322">
+  <title>奇幻三国：星汉斩妖录｜官方网站</title>
+  <meta name="description" content="随诸葛离从益州出征，研习五行法术，招募三国名将，挑战长夜荒原。前往 TapTap 体验《奇幻三国：星汉斩妖录》。">
+  <link rel="canonical" href="https://pppperry.github.io/xinghan-demon-hunt/">
+  <meta property="og:title" content="奇幻三国：星汉斩妖录">
+  <meta property="og:description" content="汉末余烬，斩妖除魔，重定三界。">
+  <meta property="og:url" content="https://pppperry.github.io/xinghan-demon-hunt/">
+  <meta property="og:image" content="https://pppperry.github.io/xinghan-demon-hunt/assets/hero-wide.jpg">
+  <link rel="icon" href="assets/icon.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
-  <header class="header wrap">
-    <a class="brand" href="#" aria-label="星汉斩妖录首页"><img src="poster-square.png" alt="" width="42" height="42"><span>星汉斩妖录<small>官方网站</small></span></a>
-    <nav aria-label="主导航"><a href="#about">游戏介绍</a><a href="#gallery">宣传画廊</a></nav>
-    <a class="button small" href="https://tap.cn/Soj4kzS3">前往 TapTap <span aria-hidden="true">↗</span></a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#" aria-label="奇幻三国：星汉斩妖录首页">
+        <img src="assets/icon.webp" alt="" width="40" height="40">
+        <span>奇幻三国<span class="brand-divider" aria-hidden="true">／</span>星汉斩妖录</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#gameplay">游戏特色</a>
+        <a href="#gallery">实机画面</a>
+        <a href="#play">扫码体验</a>
+      </nav>
+      <a class="nav-play" href="https://tap.cn/RQnjs0Mv">前往 TapTap <span aria-hidden="true">↗</span></a>
+    </div>
   </header>
-  <main id="main">
-    <section class="hero wrap">
-      <h1 class="sr-only">星汉斩妖录</h1>
+
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="game-title">
+      <h1 class="sr-only" id="game-title">奇幻三国：星汉斩妖录</h1>
       <picture class="hero-art">
-        <source media="(max-width: 600px)" srcset="poster-square.png" width="1440" height="1440">
-        <img src="hero-wide.png" width="1920" height="1080" alt="星汉斩妖录宣传插画，少年执剑立于八卦阵前，与众位英雄并肩，身后是落日长城" fetchpriority="high">
+        <source media="(max-width: 640px)" srcset="assets/hero-mobile.webp" width="1024" height="1536">
+        <img src="assets/hero-wide.jpg" alt="诸葛离与三国名将并肩而立，天边晚霞照亮城池" width="1920" height="1080" fetchpriority="high">
       </picture>
-      <div class="welcome">
-        <div>
-          
-          <h2>执剑入星汉，<wbr>与群英共赴征途<span>。</span></h2>
-          <p class="lead">少年执剑，群英相聚。走进《星汉斩妖录》的东方幻想世界。</p>
-          <a class="button" href="https://tap.cn/Soj4kzS3">在 TapTap 查看游戏 <span aria-hidden="true">↗</span></a>
+      <div class="hero-actions">
+        <p class="hero-line">汉末余烬<span> · </span>斩妖除魔<span> · </span>重定三界</p>
+        <a class="play-button" href="https://tap.cn/RQnjs0Mv">在 TapTap 体验 <span aria-hidden="true">↗</span></a>
+        <a class="hero-qr" href="https://tap.cn/RQnjs0Mv" aria-label="前往 TapTap 游戏页面，也可扫描二维码">
+          <img src="assets/taptap-qr.png" alt="TapTap 推广二维码" width="76" height="76">
+          <span>手机扫码<br>直达 TapTap</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section gameplay" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="section-heading">
+        <h2 id="gameplay-title">从益州出征，斩妖闯三界</h2>
+        <p>随诸葛离从人间起步，逐步闯入地府与天庭。</p>
+      </div>
+      <div class="gameplay-grid">
+        <div class="trailer">
+          <video controls playsinline preload="none" poster="assets/trailer-poster.webp" aria-label="奇幻三国：星汉斩妖录游戏宣传片">
+            <source src="assets/trailer.mp4" type="video/mp4">
+            <a href="assets/trailer.mp4">观看游戏宣传片</a>
+          </video>
+          <span class="media-caption">游戏宣传片</span>
         </div>
-        <div class="qr-card"><img src="taptap-qr.png" alt="星汉斩妖录 TapTap 二维码" width="108" height="108"><div><strong>扫码开启征途</strong><p>手机扫码前往 TapTap</p></div></div>
+        <div class="features">
+          <article>
+            <h3>研习五行法术</h3>
+            <p>搭配基础法术、主动法术与神通，摧毁妖穴，迎战镇守各地的妖将。</p>
+          </article>
+          <article>
+            <h3>招募三国名将</h3>
+            <p>斩妖途中超度武将，召其助战。册封神位、修复法宝，积累战力。</p>
+          </article>
+          <article>
+            <h3>挑战长夜荒原</h3>
+            <p>在无限妖潮中选择本局强化，也可用升级预设按优先级自动挑选。</p>
+          </article>
+        </div>
       </div>
     </section>
-    <section class="about wrap" id="about">
-      <div><h2>星汉之下，群英相聚</h2><p class="lead">落日映照长城，灯火点亮山河。执剑少年与群英相聚，一幅东方幻想画卷就此展开。</p></div>
-      <ol class="steps">
-        <li><div><h3>少年执剑</h3><p>青衣长剑，迎风披巾。少年立于阵前，踏上属于自己的征途。</p></div></li>
-        <li><div><h3>群英荟萃</h3><p>长戟、弓箭与羽扇交相映衬，众位英雄各展风采。</p></div></li>
-        <li><div><h3>山河入画</h3><p>远山、长城与落日，构成层次丰富的东方幻想世界。</p></div></li>
-      </ol>
-    </section>
-    <section class="gallery wrap" id="gallery">
-      
-      <h2>一览星汉风华</h2>
+
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">实机画面</h2>
+        <p>点开图片查看大图。</p>
+      </div>
       <div class="gallery-grid">
-        <button class="art-button" data-full="hero-wide.png"><img src="hero-wide.png" width="1920" height="1080" alt="星汉斩妖录横版宣传海报，执剑少年与群英相聚于长城前" loading="lazy"><span>群英共赴 <b aria-hidden="true">↗</b></span></button>
-        <button class="art-button" data-full="poster-square.png"><img src="poster-square.png" width="1440" height="1440" alt="星汉斩妖录方形宣传海报，少年站在金色八卦阵上" loading="lazy"><span>少年征途 <b aria-hidden="true">↗</b></span></button>
+        <a class="gallery-card" href="assets/battle.webp" data-gallery aria-label="放大战场斩妖实机截图">
+          <img src="assets/battle.webp" alt="战斗中的角色、怪物和法术操作栏" width="720" height="1600" loading="lazy" decoding="async">
+          <span>战场斩妖 <b aria-hidden="true">↗</b></span>
+        </a>
+        <a class="gallery-card" href="assets/map.webp" data-gallery aria-label="放大三界舆图实机截图">
+          <img src="assets/map.webp" alt="三界舆图和州郡关卡选择界面" width="720" height="1600" loading="lazy" decoding="async">
+          <span>三界舆图 <b aria-hidden="true">↗</b></span>
+        </a>
+        <a class="gallery-card" href="assets/generals.webp" data-gallery aria-label="放大三国武将实机截图">
+          <img src="assets/generals.webp" alt="武将界面和多位三国名将的头像" width="720" height="1600" loading="lazy" decoding="async">
+          <span>三国武将 <b aria-hidden="true">↗</b></span>
+        </a>
+        <a class="gallery-card" href="assets/spells.webp" data-gallery aria-label="放大五行法术实机截图">
+          <img src="assets/spells.webp" alt="法术槽与法术列表界面" width="720" height="1600" loading="lazy" decoding="async">
+          <span>五行法术 <b aria-hidden="true">↗</b></span>
+        </a>
       </div>
-      <p class="note">以上为游戏宣传插画，实际画面以游戏内为准。</p>
     </section>
-    <section class="play wrap">
-      <div><h2>星汉征途，等你启程</h2><a class="button" href="https://tap.cn/Soj4kzS3">前往游戏页面 <span aria-hidden="true">↗</span></a></div>
-      <div class="qr-card"><img src="taptap-qr.png" alt="扫描二维码打开 TapTap 游戏页" width="108" height="108" loading="lazy"><div><strong>手机扫一扫</strong><p>打开 TapTap 游戏页</p></div></div>
+
+    <section class="section play-section" id="play" aria-labelledby="play-title">
+      <div>
+        <h2 id="play-title">前往 TapTap 体验</h2>
+        <p>奇幻三国：星汉斩妖录</p>
+        <a class="play-button" href="https://tap.cn/RQnjs0Mv">打开游戏页面 <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure>
+        <a href="https://tap.cn/RQnjs0Mv">
+          <img src="assets/taptap-qr.png" alt="扫描二维码，在手机上前往星汉斩妖录 TapTap 页面" width="136" height="136" loading="lazy">
+        </a>
+        <figcaption>手机扫码前往 TapTap</figcaption>
+      </figure>
     </section>
   </main>
-  <footer class="wrap"><span>© <span id="year">2026</span> 星汉斩妖录</span><a href="https://tap.cn/Soj4kzS3">TapTap 游戏页面 ↗</a></footer>
-  <aside class="mobile-cta" aria-label="游戏入口"><strong>星汉斩妖录</strong><a class="button small" href="https://tap.cn/Soj4kzS3">前往 TapTap ↗</a></aside>
-  <dialog id="lightbox" aria-label="游戏宣传插画"><form method="dialog"><button aria-label="关闭大图">×</button></form><img id="lightbox-image" alt=""></dialog>
+
+  <footer class="shell site-footer">
+    <span>奇幻三国：星汉斩妖录</span>
+    <a href="https://tap.cn/RQnjs0Mv">TapTap 游戏页面 <span aria-hidden="true">↗</span></a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <form method="dialog">
+      <button class="close" aria-label="关闭截图大图" autofocus>×</button>
+    </form>
+    <figure>
+      <img alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
 </body>
 </html>

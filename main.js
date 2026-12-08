@@ -1,20 +1,23 @@
-const dialog = document.querySelector('#lightbox');
-const fullImage = document.querySelector('#lightbox-image');
-let lastTrigger;
-document.querySelectorAll('[data-full]').forEach(button => {
-  button.addEventListener('click', () => {
-    lastTrigger = button;
-    fullImage.src = button.dataset.full;
-    fullImage.alt = button.querySelector('img').alt;
+const dialog = document.querySelector("#lightbox");
+const image = dialog.querySelector("img");
+const caption = dialog.querySelector("figcaption");
+let activeCard;
+
+document.querySelectorAll("[data-gallery]").forEach((card) => {
+  card.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+
+    event.preventDefault();
+    activeCard = card;
+    image.src = card.href;
+    image.alt = card.querySelector("img").alt;
+    caption.textContent = card.querySelector("span").firstChild.textContent.trim();
     dialog.showModal();
-    document.body.style.overflow = 'hidden';
   });
 });
-dialog.addEventListener('click', event => {
+
+dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
-dialog.addEventListener('close', () => {
-  document.body.style.overflow = '';
-  lastTrigger?.focus();
-});
-document.querySelector('#year').textContent = new Date().getFullYear();
+
+dialog.addEventListener("close", () => activeCard?.focus());
